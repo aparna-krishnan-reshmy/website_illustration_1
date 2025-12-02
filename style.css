@@ -1,0 +1,29 @@
+html {
+    background: #20222B;
+}
+
+canvas {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Custom styles for your React previews here */
+body {
+  font-family: sans-serif;
+  -webkit-font-smoothing: auto;
+  -moz-font-smoothing: auto;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: auto;
+  text-rendering: optimizeLegibility;
+  font-smooth: always;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 450px;
+    color: currentColor;
+}
